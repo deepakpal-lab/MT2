@@ -1,8 +1,6 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: white;
-    margin: 20px;
 }
 
 .container {
@@ -23,7 +21,7 @@ body {
 }
 
 p {
-    font-size: 13px;
+    /* font-size: 13px; */
     margin-left: 10px;
 }
 
