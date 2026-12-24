@@ -1,4 +1,10 @@
 
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 20px;
+}
+
 .container {
     background-color: white;
     width: 90%;
@@ -34,7 +40,7 @@ th, td {
     font-size: 13px;
 }
 
-.heading2 {
+.heading2 th {
     background-color: #2169a5;
     color: white;
     font-weight: bold;
